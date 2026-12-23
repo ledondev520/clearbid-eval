@@ -40,4 +40,4 @@ Scoring is deterministic: a frozen golden set, fixed scoring scripts, and a fail
 
 ## Contact
 
-Keya AI Lab — minjie@withkeya.com
+Keya AI Lab — lab@withkeya.com
